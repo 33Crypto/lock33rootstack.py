@@ -1,3 +1,5 @@
+LOCK33 Technologies root stack.
+
 platform-samples
 ================
 
